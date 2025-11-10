@@ -46,7 +46,7 @@ case $COMMAND in
     list)
         if [ -z "$FILE_PATH" ]
         then
-            FILE_PATH="./src/IniFileParser/Properties/AssemblyInfo.cs"
+            FILE_PATH="./src/IniParser/Properties/AssemblyInfo.cs"
         fi
         
         eval $LIST_CMD
@@ -61,7 +61,7 @@ case $COMMAND in
 
         if [ -z "$FILE_PATH" ]
         then
-            FILE_PATH="./src/IniFileParser/Properties/AssemblyInfo.cs"
+            FILE_PATH="./src/IniParser/Properties/AssemblyInfo.cs"
         fi
 
         NEW_VERSION_REPLACE1='\[assembly: AssemblyVersion\("'$NEW_VERSION'"\)\]'
@@ -79,7 +79,7 @@ case $COMMAND in
         eval $LIST_CMD
 
         printf 'Saving change to git'
-        git add ./src/IniFileParser/Properties/AssemblyInfo.cs
+        git add ./src/IniParser/Properties/AssemblyInfo.cs
         git cm "Bumping version to $NEW_VERSION"
     ;;
 esac

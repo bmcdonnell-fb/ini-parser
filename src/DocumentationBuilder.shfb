@@ -1,6 +1,6 @@
 ﻿<project schemaVersion="1.6.0.7">
     <assemblies>
-        <assembly assemblyPath=".\build\IniFileParser.dll" xmlCommentsPath=".\build\IniFileParser.xml" commentsOnly="False" />
+        <assembly assemblyPath=".\build\IniParser.dll" xmlCommentsPath=".\build\IniParser.xml" commentsOnly="False" />
     </assemblies>
     <namespaceSummaries>
         <namespaceSummaryItem name="" isDocumented="False" />
@@ -28,7 +28,7 @@ An implementation for reading / writing INI data to streams, files and strings i
     <RootNamespaceContainer>False</RootNamespaceContainer>
     <RootNamespaceTitle />
     <HelpTitle>A simple C# library for reading and writing INI files</HelpTitle>
-    <HtmlHelpName>IniFileParserDocumentation</HtmlHelpName>
+    <HtmlHelpName>IniParserDocumentation</HtmlHelpName>
     <Language>en-US</Language>
     <CopyrightHref />
     <CopyrightText />

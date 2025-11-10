@@ -1,5 +1,5 @@
 language: csharp
-solution: src/IniFileParser.sln
+solution: src/IniParser.sln
 
 install:
   - ./install.sh
